@@ -1,0 +1,12 @@
+*.lime
+*.raw
+*.vmem
+*.dmp
+__pycache__/
+*.pyc
+.venv/
+results/
+v2_runs/
+*.docx
+.DS_Store
+Thumbs.db
