@@ -10,3 +10,4 @@ v2_runs/
 *.docx
 .DS_Store
 Thumbs.db
+docs/*.pdf
