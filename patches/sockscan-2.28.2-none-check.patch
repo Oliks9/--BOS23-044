@@ -1,0 +1,15 @@
+--- a/volatility3/framework/plugins/linux/sockscan.py
++++ b/volatility3/framework/plugins/linux/sockscan.py
+@@ -253,6 +253,12 @@
+             socket_alloc = linux.LinuxUtilities.container_of(
+                 d_inode, "socket_alloc", "vfs_inode", vmlinux
+             )
++            if not socket_alloc:
++                vollog.log(
++                    constants.LOGLEVEL_VVV,
++                    f"Skipping file at {hex(needle_addr)} as socket_alloc container_of is invalid",
++                )
++                return None
+             socket = socket_alloc.socket
+             if not (socket and socket.sk):
+                 vollog.log(
