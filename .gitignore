@@ -13,3 +13,4 @@ Thumbs.db
 docs/*.pdf
 !docs/ПЗ_Курсовая_ЛР38.pdf
 !docs/ПЗ_Курсовая_ЛР38.docx
+!docs/article/*.docx
